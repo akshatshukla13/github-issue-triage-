@@ -1,0 +1,15 @@
+# python
+__pycache__/
+venv/
+*.joblib
+backend/data/triage_history.db
+
+# node
+node_modules/
+frontend/dist/
+
+# misc
+.env
+.DS_Store
+
+.pytest_cache/

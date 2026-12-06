@@ -1,0 +1,6 @@
+# The bot itself only needs the ML stack, not the web server.
+scikit-learn>=1.4
+pandas>=2.0
+numpy>=1.26
+joblib>=1.3
+scipy>=1.11
